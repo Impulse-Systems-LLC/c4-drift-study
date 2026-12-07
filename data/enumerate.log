@@ -1,0 +1,23 @@
+filename:workspace.dsl size:0..1562: 782
+filename:workspace.dsl size:1563..3125: 230
+filename:workspace.dsl size:3126..6250: 427
+filename:workspace.dsl size:6251..12500: 485
+filename:workspace.dsl size:12501..25000: 283
+filename:workspace.dsl size:25001..50000: 103
+filename:workspace.dsl size:50001..100000: 30
+filename:workspace.dsl size:100001..200000: 5
+filename:workspace.dsl size:200001..400000: 0
+extension:dsl softwareSystem size:0..390: 688
+extension:dsl softwareSystem size:391..781: 647
+extension:dsl softwareSystem size:782..1562: 586
+extension:dsl softwareSystem size:1563..3125: 735
+extension:dsl softwareSystem size:3126..4688: 970
+extension:dsl softwareSystem size:4689..6250: 710
+extension:dsl softwareSystem size:6251..9375: 615
+extension:dsl softwareSystem size:9376..12500: 404
+extension:dsl softwareSystem size:12501..25000: 433
+extension:dsl softwareSystem size:25001..50000: 170
+extension:dsl softwareSystem size:50001..100000: 36
+extension:dsl softwareSystem size:100001..200000: 6
+extension:dsl softwareSystem size:200001..400000: 0
+6250 files

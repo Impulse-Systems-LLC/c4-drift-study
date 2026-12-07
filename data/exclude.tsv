@@ -1,0 +1,53 @@
+# repo	reason	(hand-checked 2026-12-07: the .dsl must model the repo's own system)
+Alimento-Team/chalix-ed	fork or copy
+fccn/openedx-platform	fork or copy
+m3hrab/edx-platform	fork or copy
+greyltc/scopy	fork or copy
+canonical/k8s-snap-megademo	fork or copy
+review-bench/brendanjerwin_simple_wiki	fork or copy
+Lopes-Marcio/sui	fork or copy
+cbgz121/my-sui	fork or copy
+SoftwareHeritage/snippets	fork or copy
+Byndyusoft/aact	modelling tool or test data
+FormulaMonks/renderizr	modelling tool or test data
+FormulaMonks/scaffoldizr	modelling tool or test data
+Riduidel/aadarchi	modelling tool or test data
+antoinebou12/uml-mcp	modelling tool or test data
+asciidoctor/asciidoctor-kroki	modelling tool or test data
+bauglir/Kroki.jl	modelling tool or test data
+carstenartur/Taxonomy	modelling tool or test data
+docToolchain/Bausteinsicht	modelling tool or test data
+docToolchain/docToolchain	modelling tool or test data
+erode-app/erode	modelling tool or test data
+getdraft/draftsman	modelling tool or test data
+jacekzwpl/docueye	modelling tool or test data
+labeth/engineering-model-go	modelling tool or test data
+manwithacat/dazzle	modelling tool or test data
+tech-beeline/varp	modelling tool or test data
+olgasafonova/ridge	modelling tool or test data
+TrueBubo/Graphle	modelling tool or test data
+opendatahub-io/architecture-context	modelling tool or test data
+hoprnet/contracts	modelling tool or test data
+kuhyx/archive	not a Structurizr model
+AndreaDiotallevi/andreadiotalleviart.com	demo, course, notes or personal site
+TedTschopp/tedt.org	demo, course, notes or personal site
+alexandre-touret/alexandre-touret.github.io	demo, course, notes or personal site
+islomar/my-notes	demo, course, notes or personal site
+markbac/web-content	demo, course, notes or personal site
+Riduidel/conferences	demo, course, notes or personal site
+rajatarun/resume	demo, course, notes or personal site
+plutov/packagemain	demo, course, notes or personal site
+raimu38/Learn-with-GPT	demo, course, notes or personal site
+victorrentea/petclinic	demo, course, notes or personal site
+Angular2Guy/AIDocumentLibraryChat	demo, course, notes or personal site
+Angular2Guy/AngularAndSpringWithMaps	demo, course, notes or personal site
+Angular2Guy/AngularMicroFrontendsAndMicroServices	demo, course, notes or personal site
+Angular2Guy/AngularPortfolioMgr	demo, course, notes or personal site
+Angular2Guy/MovieManager	demo, course, notes or personal site
+Angular2Guy/ReactAndGo	demo, course, notes or personal site
+NahumFGz/tesismaestriauni-launcher	demo, course, notes or personal site
+GPIG-Group-E/Masters_Project	demo, course, notes or personal site
+Aplicaciones-para-Dispositivos-Moviles/restock-platform	demo, course, notes or personal site
+uyuutosa/tensor	demo, course, notes or personal site
+Neosofia/corporate	demo, course, notes or personal site
+cclljj/LLM4Writing	demo, course, notes or personal site
