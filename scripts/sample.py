@@ -10,6 +10,7 @@ import json, os, random, re, sys
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data")
+# The study date: "active" means a commit in the year before it.
 CUTOFF = datetime(2026, 12, 7, tzinfo=timezone.utc) - timedelta(days=365)
 # Matched as whole words against name, description and topics.
 TOY = re.compile(r"\b(demos?|examples?|samples?|tutorials?|templates?|"
@@ -54,6 +55,9 @@ def main():
 
     for label, k in funnel:
         print(f"{k:6d}  {label}", file=sys.stderr)
+    if not n:  # the full run: keep the funnel for report.py
+        with open(f"{ROOT}/funnel-metadata.tsv", "w") as f:
+            f.writelines(f"{label}\t{k}\n" for label, k in funnel)
     repos = sorted(r["repo"] for r in rows)
     if n:
         random.Random(seed).shuffle(repos)

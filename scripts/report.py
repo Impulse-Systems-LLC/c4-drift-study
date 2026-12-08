@@ -10,7 +10,16 @@ path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     os.path.dirname(__file__), "..", "data", "metrics.jsonl")
 rows = [json.loads(l) for l in open(path)]
 
-funnel = [("measured", len(rows))]
+# Steps from sample.py (metadata only) come first; the last of them is
+# the set analyze.py measured.
+meta_funnel = os.path.join(os.path.dirname(path), "funnel-metadata.tsv")
+funnel = []
+if os.path.exists(meta_funnel):
+    for line in open(meta_funnel):
+        label, k = line.rstrip("\n").split("\t")
+        funnel.append((label, int(k)))
+if not funnel or funnel[-1][1] != len(rows):
+    funnel.append(("measured", len(rows)))
 
 
 def keep(label, pred):

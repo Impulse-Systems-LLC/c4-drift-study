@@ -4,7 +4,12 @@
 
 | Step | Repos |
 |---|---|
-| measured | 741 |
+| found by search | 2057 |
+| still exists | 2057 |
+| not a fork, mirror, template or archived | 2035 |
+| not a demo, tutorial or tool repo | 1624 |
+| commit in the last year | 1140 |
+| 50+ commits | 741 |
 | cloned without error | 741 |
 | has a model in its history | 732 |
 | model still in the repo | 731 |
